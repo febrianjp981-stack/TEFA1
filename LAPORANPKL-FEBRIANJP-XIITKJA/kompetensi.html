@@ -1,0 +1,439 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inti Pelaksanaan PKL - Laporan PKL Febrian Jiwa Pratama</title>
+  <meta name="description" content="BAB III Inti Pelaksanaan PKL: Penguasaan Kompetensi Keahlian TKJ dan Dokumen Scan PDF Jurnal Kegiatan PKL di TEFA SMKN 8 Malang.">
+  
+  <!-- Google Fonts: Space Grotesk & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Background Decorative Grid & Glows -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+  <div class="bg-grid-pattern"></div>
+
+  <!-- STICKY NAVBAR -->
+  <header class="site-header" id="header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <span class="logo-badge">
+          <img src="assets/logo-smkn8.png" alt="Logo SMKN 8 Malang">
+        </span>
+        <div class="brand-text">
+          <span class="brand-title">TEFA SMKN 8 MALANG</span>
+          <span class="brand-sub">Febrian Jiwa Pratama • TKJ</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Beranda</a></li>
+          <li><a href="pendahuluan.html" class="nav-link">Pendahuluan</a></li>
+          <li><a href="biodata.html" class="nav-link">Biodata</a></li>
+          <li><a href="iduka.html" class="nav-link">Profil IDUKA</a></li>
+          <li><a href="kompetensi.html" class="nav-link active">Kompetensi</a></li>
+          <li><a href="penutup.html" class="nav-link">Penutup</a></li>
+          <li><a href="lampiran.html" class="nav-link">Lampiran</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="nav-actions">
+        <button class="btn btn-outline btn-sm print-btn" onclick="window.print()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>
+          <span>Cetak / PDF</span>
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CHAPTER CONTENT -->
+  <main class="section">
+    <div class="container">
+      
+      <!-- Breadcrumb -->
+      <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+        <a href="index.html">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          Beranda
+        </a>
+        <span class="breadcrumb-separator">/</span>
+        <span class="breadcrumb-current">kompetensi</span>
+      </nav>
+
+      <!-- Header Section -->
+      <div class="section-header" style="text-align: left; margin-bottom: 2.5rem;">
+        <h1 class="section-title" style="font-size: 2.6rem;">Kompetensi</h1>
+        <p class="section-subtitle">
+          Penerapan kompetensi keahlian Teknik Komputer Dan Jaringan serta dokumen scan PDF jurnal & logbook kegiatan PKL.
+        </p>
+      </div>
+
+      <!-- Tab Switcher -->
+      <div class="tabs-control">
+        <button class="tab-btn active" data-tab="kompetensi">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          Kompetensi
+        </button>
+        <button class="tab-btn" data-tab="jurnal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          Jurnal Kegiatan PKL
+        </button>
+      </div>
+
+      <!-- skill 1–6: klik kartu untuk membuka popup deskripsi -->
+      <div class="tab-content active" id="tab-kompetensi">
+        <div class="cards-grid-3">
+          <!-- Skill 1 -->
+          <button type="button" class="skill-card glass-card" data-skill="1" aria-haspopup="dialog">
+            <div class="skill-header">
+              <div class="card-icon-box cyan-glow">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+              </div>
+            </div>
+            <h3 class="card-title">Routing, Switching</h3>
+            <p class="card-text">
+              Konfigurasi perangkat routing MikroTik RouterOS dan switch manageable.
+            </p>
+            <div class="tech-tags">
+              <span>MikroTik</span>
+              <span>Bandwidth Queue</span>
+            </div>
+            <span class="skill-open-hint">Klik untuk deskripsi</span>
+          </button>
+
+          <!-- Skill 2 -->
+          <button type="button" class="skill-card glass-card" data-skill="2" aria-haspopup="dialog">
+            <div class="skill-header">
+              <div class="card-icon-box blue-glow">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+            </div>
+            <h3 class="card-title">Perakitan PC & Maintenance Hardware</h3>
+            <p class="card-text">
+              Perakitan unit komputer desktop PC, diagnosa kerusakan komponen keras (Motherboard, RAM, SSD/HDD), serta instalasi dan setup OS Windows.
+            </p>
+            <div class="tech-tags">
+              <span>Perakitan Komputer</span>
+              <span>Diagnosa Hardware</span>
+              <span>Instalasi Windows</span>
+              <span>Maintenance PC</span>
+            </div>
+            <span class="skill-open-hint">Klik untuk deskripsi</span>
+          </button>
+
+          <!-- Skill 3 -->
+          <button type="button" class="skill-card glass-card" data-skill="3" aria-haspopup="dialog">
+            <div class="skill-header">
+              <div class="card-icon-box violet-glow">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              </div>
+            </div>
+            <h3 class="card-title">Basic Network Configuration</h3>
+            <p class="card-text">
+              Konfigurasi jaringan dasar, pengaturan IP Address, Subnet Mask, Gateway, dan pengujian koneksi jaringan.
+            </p>
+            <div class="tech-tags">
+              <span>IP Address</span>
+              <span>LAN Configuration</span>
+              <span>Tes Koneksi</span>
+            </div>
+            <span class="skill-open-hint">Klik untuk deskripsi</span>
+          </button>
+
+          <!-- Skill 4 -->
+          <button type="button" class="skill-card glass-card" data-skill="4" aria-haspopup="dialog">
+            <div class="skill-header">
+              <div class="card-icon-box emerald-glow">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+              </div>
+            </div>
+            <h3 class="card-title">Hardware dan Cabling RJ45</h3>
+            <p class="card-text">
+              Pemasangan kabel UTP Cat5 standar T568B, pengujian kontinuitas kabel LAN.
+            </p>
+            <div class="tech-tags">
+              <span>Crimping Cat5</span>
+            </div>
+            <span class="skill-open-hint">Klik untuk deskripsi</span>
+          </button>
+
+          <!-- Skill 5 -->
+          <button type="button" class="skill-card glass-card" data-skill="5" aria-haspopup="dialog">
+            <div class="skill-header">
+              <div class="card-icon-box amber-glow">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              </div>
+            </div>
+            <h3 class="card-title">Network Monitoring</h3>
+            <p class="card-text">
+              Analisis anomali lalu lintas data menggunakan Winbox, pemantauan status latency perangkat.
+            </p>
+            <div class="tech-tags">
+              <span>Winbox</span>
+            </div>
+            <span class="skill-open-hint">Klik untuk deskripsi</span>
+          </button>
+
+          <!-- Skill 6 -->
+          <button type="button" class="skill-card glass-card" data-skill="6" aria-haspopup="dialog">
+            <div class="skill-header">
+              <div class="card-icon-box cyan-glow">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+            </div>
+            <h3 class="card-title">IT Support & Kerja Tim</h3>
+            <p class="card-text">
+              Pemberian layanan helpdesk untuk instalasi OS workstation, konfigurasi printer jaringan, penanganan tiket gangguan pengguna, dan pelaporan berkala dalam Daily Standup.
+            </p>
+            <div class="tech-tags">
+              <span>Problem Solving</span>
+            </div>
+            <span class="skill-open-hint">Klik untuk deskripsi</span>
+          </button>
+        </div>
+
+        <!-- Deskripsi popup: ganti teks di dalam tiap <p> dan masukkan <img src="assets/..." alt="..."> di dalam .skill-photo-slot -->
+        <template id="skill-desc-1">
+          <p>Saya belajar mengelola jaringan yang memakai perangkat MikroTik RouterOS lewat Winbox. Di Winbox, saya memantau trafik jaringan. Kalau ada pengguna yang trafiknya tinggi, saya menambahkannya ke Queue List atau Bandwidth Queue supaya penggunaan bandwidth-nya dibatasi dan pengguna lain tidak ikut lambat. Saya juga memakai Ruijie Cloud untuk melihat IP dan data yang terpakai oleh pengguna di perangkat, dan dari situ saya bisa tahu kalau ada AP yang mati. Dari kegiatan ini saya jadi lebih paham cara mengatur dan memantau jaringan supaya tetap stabil.</p>
+          <div class="skill-modal-photos">
+            <span class="skill-modal-photos-label">Dokumentasi Foto</span>
+            <div class="skill-photo-grid">
+              <div class="skill-photo-slot">
+                <img src="assets/monitoring.jpeg" alt="Monitoring jaringan dan konfigurasi MikroTik via Winbox">
+              </div>
+              <div class="skill-photo-slot">
+                <img src="assets/menggantiswictdi210.jpeg" alt="Penggantian dan pengecekan switch jaringan di Ruang 210">
+              </div>
+            </div>
+          </div>
+        </template>
+        <template id="skill-desc-2">
+          <p>Saya dan teman-teman melakukan perakitan PC untuk TKA dan PC RPL, jika untuk TKA kita hanya melakukan cek kondisi PC apakah masih bisa ke BIOS atau tidak, jika tidak maka PC tersebut di singkirkan, jika bisa maka akan di install windows, kita melakukan pemasangan SSD/HDD dan RAM. Untuk PC RPL kita melakukan nya dari awal (belum ter rakit), jadi kita malakukan perakitan PC mulai dari nol, langkah awal nya adalah memsang CPU ke Motherboard setelah itu memasang nya ke casing PC terus memasang RAM di lanjutkan dengan SSD terus wifi crad di lanjutkan dengan kabel FRONT PANEL, jika prosesor tidak mendukung iGPU (Integrated Graphics Processing Unit) maka prosesor tersebut membutuhkan VGA setelah itu menutup PC dengan casing nya dan melakukan tes menyala atau tidak, jika berhasil menyala maka di lanjutkan dengan install windows 10/11 sesuai dengan permintaan .</p>
+          <div class="skill-modal-photos">
+            <span class="skill-modal-photos-label">Dokumentasi Foto</span>
+            <div class="skill-photo-grid">
+              <div class="skill-photo-slot">
+                <img src="assets/rakitpc.jpeg" alt="Perakitan unit PC desktop bersama pembimbing">
+              </div>
+              <div class="skill-photo-slot">
+                <img src="assets/rakitpcgw.jpg" alt="Instalasi sistem operasi Windows 10 di PC TEFA">
+              </div>
+            </div>
+          </div>
+        </template>
+        <template id="skill-desc-3">
+          <p>Saya melakukan konfigurasi jaringan dasar pada komputer, yaitu mengatur IP Address, Subnet Mask, dan Gateway supaya komputer bisa terhubung dalam satu jaringan LAN. Setelah selesai mengatur, saya melakukan tes koneksi dengan ping untuk memastikan komputer sudah bisa terhubung. Kalau tidak bisa konek, saya mengecek lagi IP-nya, apakah ada yang bentrok, gateway-nya sudah benar atau belum, dan kabel LAN-nya normal atau tidak.</p>
+          <div class="skill-modal-photos">
+            <span class="skill-modal-photos-label">Dokumentasi Foto</span>
+            <div class="skill-photo-grid">
+              <div class="skill-photo-slot">
+                <img src="assets/tesjaringan.jpeg" alt="Pengujian koneksi dan konfigurasi jaringan dasar">
+              </div>
+              <div class="skill-photo-slot">
+                <img src="assets/monitoring.jpeg" alt="Pengecekan IP dan trafik jaringan">
+              </div>
+            </div>
+          </div>
+        </template>
+        <template id="skill-desc-4">
+          <p>Jika ada kabel LAN yang tidak bisa untuk internet maka saya mencari masalah nya contoh nya melihat apakah kabel LAN  masih cocok/standart penggunaan, jika tidak maka maka langkah pertama nya adalah mengganti crimping LAN nya,jika masih tidak bisa juga maka mencari masalah pada kabel LAN nya, apakah terputus pelindung nya kabel nya rusak dan melukai tembaga nya atau memang tidak terpasang pada switch/router, jika kabel rusak maka kabel akan di ganti kabel baru (menarik kabel LAN baru),dan ntuk urutan krimping kabel LAN adalah: p orange, orange,p hijau, biru, p biru, hijau, p coklat, coklat.</p>
+          <div class="skill-modal-photos">
+            <span class="skill-modal-photos-label">Dokumentasi Foto</span>
+            <div class="skill-photo-grid">
+              <div class="skill-photo-slot">
+                <img src="assets/mengantipoeadapterdirguru.jpeg" alt="Penggantian PoE adapter dan pengecekan kabel LAN di ruang guru">
+              </div>
+              <div class="skill-photo-slot">
+                <img src="assets/menggantiswictdi210.jpeg" alt="Penataan dan re-terminasi kabel LAN pada switch">
+              </div>
+            </div>
+          </div>
+        </template>
+        <template id="skill-desc-5">
+          <p>Saya Melakukan monitoring jaringan di 2 tempat (winbox dan ruijie cloud), di winbox saya melakukan monitoring trafix, jika ada trafix yang tinggi maka saya menambahkan pengguna tersebut ke dalam antian queque atau queque list untuk me limit penggunaan trafix, jika di ruijie cloud biasanya hanya untuk melihat IP atau pengguna data yang terpakai di perangkat, dan di sini juga saya mengetahui ada AP yang mati atau tidak.</p>
+          <div class="skill-modal-photos">
+            <span class="skill-modal-photos-label">Dokumentasi Foto</span>
+            <div class="skill-photo-grid">
+              <div class="skill-photo-slot">
+                <img src="assets/monitoring.jpeg" alt="Monitoring trafik jaringan melalui Winbox dan Ruijie Cloud">
+              </div>
+              <div class="skill-photo-slot">
+                <img src="assets/tesjaringan.jpeg" alt="Pengujian kestabilan koneksi dan latency jaringan">
+              </div>
+            </div>
+          </div>
+        </template>
+        <template id="skill-desc-6">
+          <p>Saya dan teman-teman dan Pak Fatwa berkerja sama untuk memasang AP di kelas alam yang melibatkan kerjas sama tim, contoh sepeti penarikan kabel LAN, ada yang naik tangga dan menata kabel di atas, krimping kabel, memaku kabel ke dinding, dan tes LAN apakah bisa atau tidak, dan contoh lain saat LKS dan TKA kita bersama-sama menyiapkan ruang yang akan di gunakan, contoh nya ketika TKA ada yang cek kondisi PC, install ualang windows, melengkapi komponen PC, dan angkat barang barang.</p>
+          <div class="skill-modal-photos">
+            <span class="skill-modal-photos-label">Dokumentasi Foto</span>
+            <div class="skill-photo-grid">
+              <div class="skill-photo-slot">
+                <img src="assets/installulangwindows.jpg" alt="Instalasi ulang Windows untuk persiapan perangkat ruang ujian">
+              </div>
+              <div class="skill-photo-slot">
+                <img src="assets/membersihkanpcserver.jpg" alt="Pembersihan dan perawatan PC server bersama tim">
+              </div>
+            </div>
+          </div>
+        </template>
+      </div>
+
+      <!-- TAB 2: JURNAL KEGIATAN PKL (FILE SCAN PDF) -->
+      <div class="tab-content" id="tab-jurnal">
+        
+        <!-- Kotak Informasi & Petunjuk -->
+        <div class="pdf-notice-box">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          <div>
+            <strong style="color: var(--accent-cyan);">Dokumen Scan Jurnal Kegiatan PKL:</strong>
+            <p style="margin: 0.2rem 0 0; color: var(--text-muted); font-size: 0.85rem;">
+              Berikut adalah salinan berkas scan lembar jurnal kegiatan harian dan logbook selama melaksanakan Praktik Kerja Lapangan di TEFA SMK Negeri 8 Malang.
+            </p>
+          </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- [FILE SCAN JURNAL PKL (PDF)]                                -->
+        <!-- Taruh file scan PDF Anda di folder: assets/                 -->
+        <!-- Beri nama file: jurnal-kegiatan-pkl.pdf                     -->
+        <!-- ============================================================ -->
+        <div class="pdf-viewer-container glass-card">
+          <!-- Toolbar Atas PDF -->
+          <div class="pdf-toolbar">
+            <div class="pdf-info">
+              <div class="pdf-icon-badge">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              </div>
+              <div class="pdf-title-text">
+                <strong>2627-XIITKJA-FEBRIAN-JIWA-PRATAMA.pdf</strong>
+                <span>Berkas Lembar Jurnal & Logbook Harian PKL (Scan Resmi)</span>
+              </div>
+            </div>
+            <div class="pdf-actions">
+              <a href="assets/2627-XIITKJA-FEBRIAN-JIWA-PRATAMA.pdf" target="_blank" class="btn btn-primary btn-sm">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                <span>Buka PDF Layar Penuh</span>
+              </a>
+              <a href="assets/2627-XIITKJA-FEBRIAN-JIWA-PRATAMA.pdf" download class="btn btn-outline btn-sm">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>Unduh PDF</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Embed Iframe PDF -->
+          <div class="pdf-embed-wrapper">
+            <iframe src="assets/2627-XIITKJA-FEBRIAN-JIWA-PRATAMA.pdf" class="pdf-iframe" title="Scan Jurnal Kegiatan PKL">
+              <div style="padding: 3rem; text-align: center; color: var(--text-muted);">
+                <p style="font-size: 1.1rem; margin-bottom: 0.5rem; color: var(--text-primary); font-weight: 600;">Pratinjau PDF Jurnal PKL</p>
+                <p style="margin-bottom: 1.5rem; font-size: 0.9rem;">Silakan letakkan file scan PDF Anda dengan nama <code>jurnal-kegiatan-pkl.pdf</code> di dalam folder <code>assets/</code>.</p>
+                <a href="assets/2627-XIITKJA-FEBRIAN-JIWA-PRATAMA.pdf" target="_blank" class="btn btn-primary btn-sm">Buka Berkas PDF</a>
+              </div>
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Chapter Bottom Navigation -->
+      <div class="chapter-nav-wrapper">
+        <a href="iduka.html" class="chapter-nav-btn prev">
+          <div class="nav-btn-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          </div>
+          <div class="nav-btn-meta">
+            <span class="nav-btn-dir">Halaman Sebelumnya</span>
+            <span class="nav-title">Profil Mitra IDUKA</span>
+          </div>
+        </a>
+
+        <a href="penutup.html" class="chapter-nav-btn next">
+          <div class="nav-btn-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+          <div class="nav-btn-meta">
+            <span class="nav-btn-dir">Halaman Berikutnya</span>
+            <span class="nav-title">Penutup & Evaluasi</span>
+          </div>
+        </a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="logo-badge">
+              <img src="assets/logo-smkn8.png" alt="Logo SMKN 8 Malang">
+            </span>
+            <div class="brand-text">
+              <span class="brand-title">TEFA SMKN 8 MALANG</span>
+              <span class="brand-sub">Febrian Jiwa Pratama • TKJ</span>
+            </div>
+          </a>
+          <p class="footer-brand-desc">
+            Website Laporan Resmi Praktik Kerja Lapangan (PKL) Kompetensi Keahlian Teknik Komputer Dan Jaringan (TKJ) di Teaching Factory (TEFA) SMK Negeri 8 Malang.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h4 class="footer-heading">Kemitraan & Legalitas</h4>
+          <ul class="footer-menu-plain">
+            <li><strong>Sekolah:</strong> SMK Negeri 8 Malang</li>
+            <li><strong>Tempat PKL:</strong> TEFA SMKN 8 Malang</li>
+            <li><strong>Tahun Ajaran:</strong> 2026/2027</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Febrian Jiwa Pratama.</p>
+        <div class="footer-badge-tech">
+          <span>HTML5</span> • <span>Modern CSS</span> • <span>Glassmorphism</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING SCROLL TO TOP -->
+  <button class="btn-scroll-top" id="scrollTopBtn" aria-label="Kembali ke atas">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <!-- POPUP DESKRIPSI SKILL -->
+  <div class="lightbox-modal" id="skillModal" role="dialog" aria-modal="true" aria-labelledby="skillModalTitle" hidden>
+    <div class="lightbox-overlay" id="skillOverlay"></div>
+    <div class="lightbox-content project-modal-content skill-modal-content">
+      <button class="lightbox-close" id="skillClose" type="button" aria-label="Tutup deskripsi">&times;</button>
+      <span class="skill-modal-kicker" id="skillModalKicker">Skill</span>
+      <h2 id="skillModalTitle"></h2>
+      <div class="tech-tags skill-modal-tags" id="skillModalTags"></div>
+      <div class="skill-modal-body" id="skillModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Script -->
+  <script src="js/main.js"></script>
+</body>
+</html>
